@@ -1,0 +1,932 @@
+/*=========================================
+    HOUSE OF KHABEYEKA
+    STYLE SHEET V2
+=========================================*/
+
+/*=========================
+        VARIABLES
+=========================*/
+
+:root{
+
+    --gold:#C8A24A;
+    --black:#111111;
+    --cream:#F8F2EE;
+    --white:#ffffff;
+    --gray:#666666;
+    --light-gray:#f3f3f3;
+
+    --shadow:0 10px 30px rgba(0,0,0,.08);
+    --hover-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+/*=========================
+        RESET
+=========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--cream);
+    color:var(--black);
+    line-height:1.7;
+
+}
+
+img{
+
+    display:block;
+    width:100%;
+
+}
+
+a{
+
+    text-decoration:none;
+    color:inherit;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+button,
+input,
+select{
+
+    font-family:inherit;
+
+}
+
+/*=========================
+        NAVBAR
+=========================*/
+
+header{
+
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:white;
+    box-shadow:0 2px 15px rgba(0,0,0,.05);
+
+}
+
+.navbar{
+
+    width:90%;
+    max-width:1400px;
+
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    height:90px;
+
+}
+
+.logo-section{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.logo img{
+
+    width:50px;
+
+}
+
+.brand-name{
+
+    font-family:'Playfair Display',serif;
+    font-size:24px;
+    letter-spacing:1px;
+
+}
+
+.nav-links{
+
+    display:flex;
+    gap:40px;
+
+}
+
+.nav-links a{
+
+    position:relative;
+    font-size:15px;
+    font-weight:500;
+    transition:.3s;
+
+}
+
+.nav-links a:hover,
+.nav-links .active{
+
+    color:var(--gold);
+
+}
+
+.nav-links a::after{
+
+    content:"";
+    position:absolute;
+
+    left:0;
+    bottom:-8px;
+
+    width:0;
+    height:2px;
+
+    background:var(--gold);
+    transition:.3s;
+
+}
+
+.nav-links a:hover::after,
+.nav-links .active::after{
+
+    width:100%;
+
+}
+
+.nav-icons{
+
+    display:flex;
+    gap:20px;
+
+}
+
+.nav-icons img{
+
+    width:22px;
+    transition:.3s;
+
+}
+
+.nav-icons img:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/*=========================
+        HERO
+=========================*/
+
+.home-hero{
+
+    position:relative;
+
+    height:80vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center; 
+    text-align:center;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("../images/background.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+}
+
+.hero-content{
+
+    max-width:750px;
+    color:white;
+    animation:fadeUp 1s ease;
+
+}
+
+.hero-tag{
+
+    display:inline-block;
+    padding:10px 22px;
+    border-radius:40px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+    margin-bottom:25px;
+    font-size:14px;
+
+}
+
+.hero-title{
+
+    font-family:'Playfair Display',serif;
+    font-size:65px;
+    line-height:1.1;
+    margin-bottom:25px;
+
+}
+
+.hero-subtitle{
+
+    width:85%;
+    margin:auto;
+    opacity:.95;
+    margin-bottom:45px;
+
+}
+
+/*=========================
+        BUTTONS
+=========================*/
+
+.hero-buttons{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+
+}
+
+.btn-primary,
+.btn-secondary{
+
+    padding:16px 35px;
+    border-radius:40px;
+    transition:.35s;
+    font-weight:600;
+
+}
+
+.btn-primary{
+
+    background:var(--gold);
+    color:white;
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-4px);
+    box-shadow:var(--hover-shadow);
+
+}
+
+.btn-secondary{
+
+    border:2px solid white;
+    color:white;
+
+}
+
+.btn-secondary:hover{
+
+    background:white;
+    color:black;
+
+}
+
+
+.featured-artists{
+
+    background:white;
+    padding:100px 8%;
+
+}
+
+.section-heading{
+
+    text-align:center;
+    max-width:700px;
+    margin:auto auto 70px;
+
+}
+
+.section-tag{
+
+    color:var(--gold);
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-size:13px;
+
+}
+
+.section-heading h2{
+
+    font-family:'Playfair Display',serif;
+    font-size:45px;
+    margin:15px 0;
+
+}
+
+.section-heading p{
+
+    color:var(--gray);
+
+}
+
+.artist-grid{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+
+}
+
+.artist-card{
+
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    transition:.35s;
+
+}
+
+.artist-card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:var(--hover-shadow);
+
+}
+
+.artist-image{
+
+    overflow:hidden;
+
+    height:320px;
+
+}
+
+.artist-image img{
+
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+
+}
+
+.artist-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.artist-info{
+
+    padding:25px;
+    text-align:center;
+
+}
+
+.artist-info h3{
+
+    font-family:'Playfair Display',serif;
+    margin-bottom:10px;
+
+}
+
+.artist-role{
+
+    color:var(--gold);
+    font-size:14px;
+    margin-bottom:15px;
+
+}
+
+.artist-info p{
+
+    color:var(--gray);
+    font-size:14px;
+
+}
+
+.view-all-btn{
+
+    display:inline-block;
+    margin-top:50px;
+    background:var(--gold);
+    color:white;
+    padding:14px 30px;
+    border-radius:30px;
+    transition:.3s;
+
+}
+
+.view-all-btn:hover{
+
+    background:black;
+
+    transform:translateY(-3px);
+
+}
+
+
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+.featured-artworks{
+
+    padding:100px 8%;
+    background:var(--cream);
+
+}
+
+.Artworks{
+
+    text-align:center;
+    margin-bottom:60px;
+
+}
+
+.Artworks h1{
+
+    font-family:'Playfair Display',serif;
+    font-size:46px;
+    margin-bottom:15px;
+
+}
+
+.Artworks p{
+
+    color:var(--gray);
+
+}
+
+.artwork-grid{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+
+}
+
+.artwork-card{
+
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    transition:.35s;
+
+}
+
+.artwork-card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:var(--hover-shadow);
+
+}
+
+.artwork-card img{
+
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    transition:.5s;
+
+}
+
+.artwork-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.artwork-card h3{
+
+    padding:22px 25px 8px;
+    font-family:'Playfair Display',serif;
+    font-size:24px;
+
+}
+
+.artwork-card .artist{
+
+    padding:0 25px;
+    color:var(--gray);
+
+}
+
+.artwork-card .price{
+
+    padding:12px 25px;
+    color:var(--gold);
+    font-weight:700;
+    font-size:18px;
+
+}
+
+.view-details-btn{
+
+    display:inline-block;
+    margin:0 25px 25px;
+    background:var(--gold);
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    transition:.3s;
+
+}
+
+.view-details-btn:hover{
+
+    background:var(--black);
+
+}
+
+
+.browse-page{
+
+    width:90%;
+    max-width:1400px;
+    margin:70px auto;
+    display:grid;
+    grid-template-columns:280px 1fr;
+    gap:45px;
+
+}
+
+/*=====================================
+            FILTERS
+======================================*/
+
+.filters{
+
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    position:sticky;
+    top:120px;
+    height:fit-content;
+
+}
+
+.filters h2{
+
+    font-family:'Playfair Display',serif;
+    margin-bottom:30px;
+    font-size:28px;
+
+}
+
+.filter-section{
+
+    margin-bottom:35px;
+
+}
+
+.filter-section h4{
+
+    margin-bottom:15px;
+    color:#444;
+
+}
+
+.filter-section label{
+
+    display:block;
+    margin-bottom:12px;
+    color:#666;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.filter-section label:hover{
+    color:var(--gold);
+
+}
+
+.filter-section input[type=range]{
+    width:100%;
+    accent-color:var(--gold);
+
+}
+
+/*=====================================
+            GALLERY
+======================================*/
+
+.gallery h1{
+
+    text-align:center;
+    font-family:'Playfair Display',serif;
+    font-size:46px;
+    margin-bottom:15px;
+
+}
+
+.gallery-subtitle{
+
+    text-align:center;
+    color:var(--gray);
+    margin-bottom:40px;
+
+}
+
+.gallery-grid{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+
+}
+
+
+
+.art-card{
+
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    position:relative;
+    box-shadow:var(--shadow);
+    transition:.35s;
+
+}
+
+.art-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:var(--hover-shadow);
+
+}
+
+.art-card img{
+
+    width:100%;
+    height:270px;
+    object-fit:cover;
+    transition:.5s;
+
+}
+
+.art-card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+/* Availability Badge */
+
+.badge{
+
+    position:absolute;
+    top:15px;
+    left:15px;
+    background:var(--gold);
+    color:white;
+    padding:6px 15px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:600;
+
+}
+
+/* Wishlist */
+
+.wishlist{
+    position:absolute;
+    top:15px;
+    right:15px;
+    width:42px;
+    height:42px;
+    border:none;
+    border-radius:50%;
+    background:white;
+    cursor:pointer;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+
+}
+
+.wishlist:hover{
+
+    background:var(--gold);
+    color:white;
+
+}
+
+.wishlist.active{
+
+    background:var(--gold);
+    color:white;
+
+}
+
+/* Card Content */
+
+.card-content{
+
+    padding:22px;
+
+}
+
+.card-content h3{
+
+    font-family:'Playfair Display',serif;
+    margin-bottom:8px;
+    font-size:24px;
+
+}
+
+.card-content p{
+
+    color:var(--gray);
+    margin-bottom:12px;
+
+}
+
+.card-content span{
+
+    display:block;
+    color:var(--gold);
+    font-size:18px;
+    font-weight:700;
+    margin-bottom:20px;
+
+}
+
+.card-btn{
+
+    display:block;
+    text-align:center;
+    background:var(--gold);
+    color:white;
+    padding:14px;
+    border-radius:10px;
+    transition:.3s;
+
+}
+
+.card-btn:hover{
+
+    background:var(--black);
+
+}
+
+/*=====================================
+            LOAD MORE
+======================================*/
+
+.load-more{
+
+    text-align:center;
+    margin-top:50px;
+
+}
+
+#loadMoreBtn{
+
+    background:white;
+    color:var(--gold);
+    border:2px solid var(--gold);
+    padding:15px 45px;
+    border-radius:10px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+#loadMoreBtn:hover{
+
+    background:var(--gold);
+    color:white;
+
+}
+
+
+.footer{
+
+    background:#111;
+    color:white;
+    padding:70px 8% 30px;
+
+}
+
+.footer-container{
+
+    display:grid;
+    grid-template-columns:
+    2fr
+    1fr
+    1fr
+    1.5fr
+    2fr;
+    gap:40px;
+
+}
+
+.footer h4{
+
+    margin-bottom:20px;
+
+}
+
+.footer-links,
+.footer-help{
+
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+
+}
+
+.footer a{
+
+    transition:.3s;
+
+}
+
+.footer a:hover{
+
+    color:var(--gold);
+
+}
+
+.footer-logo{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:15px;
+
+}
+
+.footer-logo img{
+
+    width:50px;
+
+}
+
+.footer-newsletter form{
+
+    display:flex;
+    overflow:hidden;
+    border-radius:8px;
+
+}
+
+.footer-newsletter input{
+
+    flex:1;
+    padding:14px;
+    border:none;
+
+}
+
+.footer-newsletter button{
+
+    width:60px;
+    background:var(--gold);
+    border:none;
+    cursor:pointer;
+
+}
+
+.footer-bottom{
+
+    display:flex;
+    justify-content:space-between;
+    margin-top:50px;
+    border-top:1px solid rgba(255,255,255,.2);
+    padding-top:25px;
+    color:#bbb;
+
+}
